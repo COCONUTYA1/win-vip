@@ -1,0 +1,21 @@
+{
+  "node_name": "node-a",
+  "interface_name": "以太网",
+  "vip_ipv4": "10.100.20.254",
+  "vip_netmask_ipv4": "255.255.255.0",
+  "listen_addr": "0.0.0.0:9999",
+  "peers": [
+    "10.100.20.174:9999"
+  ],
+  "priority": 120,
+  "advert_interval_ms": 1000,
+  "master_down_interval_ms": 3500,
+  "preempt": true,
+  "auth_key": "change-me-please",
+  "arp_refresh": true,
+  "dry_run": false,
+
+  "track_processes": [""],
+  "process_check_interval_ms": 1000,
+  "priority_penalty_on_process_down": 80
+}
